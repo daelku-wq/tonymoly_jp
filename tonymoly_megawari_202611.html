@@ -937,7 +937,14 @@ body.deck .slide.on:has(> .g2), body.deck .slide.on:has(> .g2w), body.deck .slid
 #sdraw li.pt{cursor:default;font-size:11.5px;color:#9ca3af;letter-spacing:.06em;padding:14px 8px 4px}#sdraw li.pt:hover{background:none}
 #sdraw .x{position:absolute;top:18px;right:16px;border:none;background:none;font-size:18px;cursor:pointer;color:#6b7280}
 @media print{#snav,#sdim,#sdraw,#tip{display:none!important}}
-.ldr.ldh>div{font-size:12px!important;font-weight:800!important;color:#9ca3af!important}.cfp .cfb{margin:0}.cfp{justify-content:space-around!important}body.deck .slide:not(.on){display:none!important}.sbn .nx>div>ul{justify-content:flex-start!important;gap:30px;margin-top:22px!important}.sbn .nx>div>ul>li{margin:0!important}</style>
+.ldr.ldh>div{font-size:12px!important;font-weight:800!important;color:#9ca3af!important}.cfp .cfb{margin:0}.cfp{justify-content:space-around!important}body.deck .slide:not(.on){display:none!important}.sbn .nx>div>ul{justify-content:flex-start!important;gap:30px;margin-top:22px!important}.sbn .nx>div>ul>li{margin:0!important}
+.lp{flex:0 0 auto!important;margin-bottom:14px!important}
+.lp>div{padding:12px 14px!important}
+.lp b{font-size:30px!important;margin:2px 0 2px!important}
+.lp+div{flex:1;display:flex;flex-direction:column;margin-top:0!important}
+.lp+div .lyt{flex:1;height:100%}
+.lp+div .lyt td,.lp+div .lyt th{padding-top:14px;padding-bottom:14px}
+</style>
 <script>document.addEventListener('DOMContentLoaded',()=>{const m=location.search.match(/s=(\d+)/);if(m){document.body.classList.add('one');const el=document.querySelector('.slide[data-n="'+m[1]+'"]');if(el)el.classList.add('on');}});</script>
 </head><body>
 <section class="slide cover" data-n="1">
